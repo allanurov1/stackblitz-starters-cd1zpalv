@@ -1,0 +1,7 @@
+{
+  "languages": [
+    { "code": "ru", "name": "Русский", "isDefault": true, "isActive": true },
+    { "code": "tm", "name": "Türkmen", "isDefault": false, "isActive": true }
+  ],
+  "fallbackLanguage": "ru"
+}

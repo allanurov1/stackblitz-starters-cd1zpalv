@@ -1,0 +1,169 @@
+{
+  "nav_login": {
+    "ru": "Вход",
+    "tm": "Giriş",
+    "auto": true
+  },
+  "nav_add": {
+    "ru": "Подать объявление",
+    "tm": "Bildirişi goşmak",
+    "auto": true
+  },
+  "footer_rights": {
+    "ru": "© 2026 Все права защищены.",
+    "tm": "© 2026 Ähli hukuklar goralan",
+    "auto": true
+  },
+  "nav_ads": {
+    "ru": "Объявления",
+    "tm": "Bildirişler"
+  },
+  "nav_news": {
+    "ru": "Новости",
+    "tm": "Habarlar"
+  },
+  "nav_admin": {
+    "ru": "Админ",
+    "tm": "Admin"
+  },
+  "page_title_news": {
+    "ru": "Свежие новости",
+    "tm": "Täze habarlar"
+  },
+  "search_placeholder": {
+    "ru": "Поиск по объявлениям...",
+    "tm": "Gözleg bildirişlerden"
+  },
+  "nav_add_ad": {
+    "ru": "Подать объявление",
+    "tm": "Bildirişi goşmak"
+  },
+  "post.category": {
+    "ru": "Категория",
+    "tm": ""
+  },
+  "post.info": {
+    "ru": "Информация",
+    "tm": ""
+  },
+  "post.placeholder.title": {
+    "ru": "Наименование",
+    "tm": ""
+  },
+  "post.placeholder.price": {
+    "ru": "Цена (TMT)",
+    "tm": ""
+  },
+  "post.placeholder.location": {
+    "ru": "Выберите место...",
+    "tm": ""
+  },
+  "post.placeholder.phone": {
+    "ru": "Телефон",
+    "tm": ""
+  },
+  "post.placeholder.desc": {
+    "ru": "Описание",
+    "tm": ""
+  },
+  "post.media": {
+    "ru": "Медиа",
+    "tm": ""
+  },
+  "post.allow_comments": {
+    "ru": "Разрешить комментарии",
+    "tm": ""
+  },
+  "post.agree": {
+    "ru": "Я согласен с правилами Leglek.tm",
+    "tm": ""
+  },
+  "post.publish": {
+    "ru": "Опубликовать объявление",
+    "tm": ""
+  },
+  "ui.select_category": {
+    "ru": "Выберите категорию",
+    "tm": ""
+  },
+  "ui.back": {
+    "ru": "Назад",
+    "tm": ""
+  },
+  "post.specs": {
+    "ru": "Характеристики",
+    "tm": ""
+  },
+  "post.select": {
+    "ru": "Выберите...",
+    "tm": ""
+  },
+  "post.yes": {
+    "ru": "Да",
+    "tm": ""
+  },
+  "post.no": {
+    "ru": "Нет",
+    "tm": ""
+  },
+  "no_news_message": {
+    "ru": "Ковус, новостей пока нет. Самое время создать первую!",
+    "tm": ""
+  },
+  "nav_cars": {
+    "ru": "Автомобили",
+    "tm": ""
+  },
+  "search_button": {
+    "ru": "Найти",
+    "tm": ""
+  },
+  "nav_special": {
+    "ru": "Спецтехника",
+    "tm": ""
+  },
+  "nav_parts": {
+    "ru": "Автозапчасти",
+    "tm": ""
+  },
+  "nav_add_post": {
+    "ru": "Новое объявление",
+    "tm": ""
+  },
+  "latest_ads_title": {
+    "ru": "Täze bildirişler",
+    "tm": ""
+  },
+  "show_more_ads": {
+    "ru": "Hemmesini görkez",
+    "tm": ""
+  },
+  "footer_about": {
+    "ru": "Первая современная площадка объявлений и новостей в Туркменистане. Покупайте и продавайте автомобили, запчасти и спецтехнику быстро и удобно.",
+    "tm": ""
+  },
+  "footer_sections": {
+    "ru": "Разделы",
+    "tm": ""
+  },
+  "footer_support": {
+    "ru": "Помощь",
+    "tm": ""
+  },
+  "footer_rules": {
+    "ru": "Правила сайта",
+    "tm": ""
+  },
+  "footer_adv": {
+    "ru": "Рекламодателям",
+    "tm": ""
+  },
+  "footer_contacts": {
+    "ru": "Контакты",
+    "tm": ""
+  },
+  "footer_apps": {
+    "ru": "Мобильное приложение",
+    "tm": ""
+  }
+}
